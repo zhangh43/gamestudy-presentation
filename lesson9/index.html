@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="第九课，在 My Project 中为社团老师、班主任和教导主任创建课程管理 SaaS。">
+  <title>第九课 · My Project 社团课程管理 SaaS</title>
+  <link rel="stylesheet" href="../shared/lesson.css">
+  <link rel="stylesheet" href="project.css">
+  <script src="../shared/deck.js" defer></script>
+  <script src="prompts.js" defer></script>
+</head>
+<body>
+  <noscript><div class="noscript">请启用 JavaScript 翻页，或下载 <a href="lesson9.pptx">PowerPoint 课件</a>。</div></noscript>
+  <main class="deck" id="deck" aria-label="第九课 · 社团课程管理 SaaS">
+    <section class="slide cover active" aria-labelledby="cover-title" tabindex="-1">
+      <div class="cover-layout">
+        <div class="cover-copy">
+          <p class="kicker">第 9 课 <span>/</span> My Project</p>
+          <h1 id="cover-title">为社团做一套<br>课程管理 <em>SaaS</em></h1>
+          <p class="lead">先看老师的系统，再打开 My Project 标签页，做出你们自己的版本。</p>
+        </div>
+        <img class="cover-art" src="club-workshop.jpg" alt="机器人社团课堂上，老师在记录本上为学生的作品评分">
+      </div>
+    </section>
+
+    <section class="slide" aria-labelledby="demo-title" tabindex="-1" hidden>
+      <div class="sheet">
+        <p class="kicker">老师演示 <span>/</span> My Project</p>
+        <h2 id="demo-title">小禾得了六星，谁会收到提醒？</h2>
+        <p class="lead">老师打开自己做的课程管理 SaaS，用机器人社团的一节课演示。</p>
+        <ol class="demo-steps">
+          <li><h3>社团老师</h3><p>选 5 月 12 日的课，给一班的小禾评六星，给二班的小宇保留五星，保存评分。</p></li>
+          <li><h3>班主任</h3><p>一班班主任查看 5 月 13 日的待办，在班里表扬小禾后标记完成。</p></li>
+          <li><h3>教导主任</h3><p>打开全校视图，查看一班班主任的完成进度，再查两位学生选了哪门课。</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="slide role-slide" aria-labelledby="club-title" tabindex="-1" hidden>
+      <div class="sheet">
+        <p class="kicker">My Project <span>/</span> 提示词 1</p>
+        <h2 id="club-title">社团老师的课堂评分</h2>
+        <p class="lead">打开 My Project 标签页，新建一个项目，输入这段提示词。</p>
+        <blockquote id="club-prompt">创建一个社团管理应用，社团老师可以给每节课评分，默认五颗星，最高六颗星。上课日期可选择。评分结果保存</blockquote>
+        <div class="copy-row no-print">
+          <button type="button" class="copy" data-prompt="club-prompt" aria-label="复制社团老师提示词">复制提示词</button><span role="status"></span>
+        </div>
+        <p class="try"><strong>试一试</strong><span>挑两个上课日期，给同一名学生分别保存五星和六星。重新打开两节课，分数各是多少？</span></p>
+      </div>
+    </section>
+
+    <section class="slide role-slide" aria-labelledby="homeroom-title" tabindex="-1" hidden>
+      <div class="sheet">
+        <p class="kicker">My Project <span>/</span> 提示词 2</p>
+        <h2 id="homeroom-title">班主任的次日表扬待办</h2>
+        <p class="lead">回到刚才的项目，保留评分功能，继续输入第二段提示词。</p>
+        <blockquote id="homeroom-prompt">在上述社团管理应用中引入班主任角色，每个学生属于一个班主任，一个社团的学生可能来自不同班级。社团老师课上的评分，如果是6星，需要生成班主任待办事项，让班主任第二天班级表扬。</blockquote>
+        <div class="copy-row no-print">
+          <button type="button" class="copy" data-prompt="homeroom-prompt" aria-label="复制班主任提示词">复制提示词</button><span role="status"></span>
+        </div>
+        <p class="try"><strong>试一试</strong><span>同一节课，一班学生得六星，二班学生得五星。分别打开两位班主任的待办，核对学生姓名和表扬日期。</span></p>
+      </div>
+    </section>
+
+    <section class="slide role-slide" aria-labelledby="director-title" tabindex="-1" hidden>
+      <div class="sheet">
+        <p class="kicker">My Project <span>/</span> 提示词 3</p>
+        <h2 id="director-title">教导主任的全校视图</h2>
+        <p class="lead">在同一个项目里加入第三个角色，让教导主任看到各班的情况。</p>
+        <blockquote id="director-prompt">在上述应用中加入教导主任角色。可以看到全局信息，每个班主任的待办事项完成程度，录入社团课程目录，和学生的选课情况</blockquote>
+        <div class="copy-row no-print">
+          <button type="button" class="copy" data-prompt="director-prompt" aria-label="复制教导主任提示词">复制提示词</button><span role="status"></span>
+        </div>
+        <p class="try"><strong>试一试</strong><span>录入一门社团课和两名学生的选课记录。让一位班主任完成表扬，再回教导主任页面查看进度。</span></p>
+      </div>
+    </section>
+
+    <section class="slide" aria-labelledby="test-title" tabindex="-1" hidden>
+      <div class="sheet">
+        <p class="kicker">同伴互测 <span>/</span> 同一个项目</p>
+        <h2 id="test-title">同一节课的两条评分</h2>
+        <p class="lead">用你们的系统重做 5 月 12 日的机器人社团课，核对这节课产生的记录。</p>
+        <table class="records">
+          <thead><tr><th scope="col">核对项目</th><th scope="col">小禾 · 一班</th><th scope="col">小宇 · 二班</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">当堂评分</th><td>六星</td><td>五星（默认）</td></tr>
+            <tr><th scope="row">次日待办</th><td>一班班主任表扬小禾</td><td>没有表扬待办</td></tr>
+            <tr><th scope="row">主任查看进度</th><td>一班的这项表扬已完成</td><td>二班无新增待办</td></tr>
+            <tr><th scope="row">学生选课记录</th><td>机器人社团</td><td>机器人社团</td></tr>
+          </tbody>
+        </table>
+        <p class="try"><strong>换个日期再测</strong><span>这次给小宇六星、小禾五星。哪位班主任会收到新的待办？</span></p>
+      </div>
+    </section>
+
+    <section class="slide closing-slide" aria-labelledby="closing-title" tabindex="-1" hidden>
+      <div class="sheet">
+        <p class="kicker">学生作品 <span>/</span> 社团教师培训</p>
+        <h2 id="closing-title">下学期，<br><em>由你们给老师上课</em></h2>
+        <p class="lead">我们会选出优秀学生代表，<br class="wide-break">用你们自己做的课程管理系统，给所有社团老师培训。</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="toolbar">
+    <a href="teacher.html" aria-label="查看教师参考" title="教师参考">✎</a>
+    <button id="help-button" type="button" aria-label="查看演示快捷键" aria-expanded="false" aria-controls="help-panel">?</button>
+  </div>
+  <div class="help-panel" id="help-panel" hidden>
+    <strong>演示快捷键</strong>
+    <p>← / → 或 PageUp / PageDown 翻页<br>空格到下一页，Home / End 到首页或末页<br>F 切换全屏，Esc 关闭帮助<br>手机可左右轻扫翻页。</p>
+    <p><a href="../lesson8/index.html">← 第八课</a> · <a href="teacher.html">教师参考</a> · <a href="lesson9.pptx" download>下载 PPT</a></p>
+  </div>
+  <span class="nav-hint" id="nav-hint">← → 翻页 · F 全屏</span>
+  <nav class="nav" aria-label="课程翻页">
+    <button id="prev" type="button" aria-label="上一页" disabled>←</button>
+    <div class="progress" aria-hidden="true"><i id="progress-bar"></i></div>
+    <span class="counter" id="counter" aria-live="polite" aria-atomic="true">1 / 7</span>
+    <button id="next" type="button" aria-label="下一页">→</button>
+    <button class="fullscreen" id="fullscreen" type="button" aria-label="进入全屏" title="全屏（F）">⛶</button>
+  </nav>
+  <div class="sr-only" id="presentation-status" role="status"></div>
+</body>
+</html>

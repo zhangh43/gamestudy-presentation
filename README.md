@@ -17,6 +17,14 @@
 第 5–8 课适合初一年级，选题范围开放。每课用两个可玩示例展示不同思路，学生可选择其他已学内容或另创玩法；体育课制作网页运动小游戏。
 第七课的实验是注明假定条件的简化模型。第八课按 `B` 出手、`J` 跳跃，也可点击按钮；离开游戏所在页或进入后台会暂停，返回后手动继续。
 
+## 第九课 · My Project 社团课程管理 SaaS
+
+[网页课件](lesson9/index.html) · [PowerPoint 课件](lesson9/lesson9.pptx) · [教师参考](lesson9/teacher.html)
+
+共 7 页。老师先演示自己的系统，学生再在 My Project 的同一个项目里依次加入社团老师、班主任和教导主任。网页第 3–5 页可复制角色提示词。第 6 页用跨班社团的五星和六星评分互测，最后一页介绍下学期由优秀学生代表用自己的系统给所有社团老师培训的安排。
+
+## 浏览器演示
+
 可以直接用浏览器打开对应的 `lessonN/index.html`，无需联网。
 复制课件时请保留对应的 `lessonN/` 文件夹及同级 `shared/` 文件夹。
 左右方向键翻页，空格下一页，`F` 全屏，`Home` / `End` 跳到首页 / 末页；
@@ -42,6 +50,7 @@ cloud security group. Open:
 - `http://SERVER_IP:8080/lesson6` — sixth presentation: geography adventure
 - `http://SERVER_IP:8080/lesson7` — seventh presentation: life science exploration
 - `http://SERVER_IP:8080/lesson8` — eighth presentation: virtual sports games
+- `http://SERVER_IP:8080/lesson9` — ninth presentation: building a course management SaaS in My Project
 - `http://SERVER_IP:8080/lesson1/game.html` — first lesson's game
 - `http://SERVER_IP:8080/lesson1/teacher.html` — first lesson's teacher notes
 - `http://SERVER_IP:8080/lesson2/teacher.html` — second lesson's teacher notes
@@ -51,6 +60,7 @@ cloud security group. Open:
 - `http://SERVER_IP:8080/lesson6/teacher.html` — sixth lesson's teacher notes
 - `http://SERVER_IP:8080/lesson7/teacher.html` — seventh lesson's teacher notes
 - `http://SERVER_IP:8080/lesson8/teacher.html` — eighth lesson's teacher notes
+- `http://SERVER_IP:8080/lesson9/teacher.html` — ninth lesson's teacher notes
 
 The root URL redirects to lesson 1. Lesson directory URLs automatically gain a
 trailing slash so relative links and images resolve correctly.

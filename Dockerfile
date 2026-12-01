@@ -9,4 +9,5 @@ COPY lesson5/ /usr/share/nginx/html/lesson5/
 COPY lesson6/ /usr/share/nginx/html/lesson6/
 COPY lesson7/ /usr/share/nginx/html/lesson7/
 COPY lesson8/ /usr/share/nginx/html/lesson8/
+COPY lesson9/ /usr/share/nginx/html/lesson9/
 COPY shared/ /usr/share/nginx/html/shared/

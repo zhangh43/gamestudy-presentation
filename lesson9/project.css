@@ -1,0 +1,137 @@
+:root {
+  --ink: #173c39;
+  --muted: #4d635e;
+  --paper: #f8f6ed;
+  --teal: #18685e;
+  --gold: #efd07b;
+}
+
+.slide {
+  padding: clamp(50px, 6vh, 80px) clamp(24px, 7vw, 120px) 92px;
+  background: var(--paper);
+}
+.slide::before, .slide::after { display: none; }
+.sheet, .cover-layout {
+  width: min(100%, 1320px);
+  margin: auto;
+}
+.kicker {
+  display: flex;
+  align-items: center;
+  gap: .85em;
+  margin: 0 0 clamp(22px, 4vh, 44px);
+  color: var(--teal);
+  font-size: clamp(16px, 1.4vw, 23px);
+  font-weight: 700;
+}
+.kicker span { color: #ad871f; }
+.slide h1, .slide h2 {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
+  font-weight: 700;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.slide h2 { font-size: clamp(34px, 4.2vw, 66px); margin: 0; line-height: 1.22; }
+.slide em { color: var(--teal); font-style: normal; }
+.slide .lead {
+  margin: 18px 0 0;
+  font-size: clamp(19px, 1.8vw, 29px);
+  color: var(--muted);
+}
+.cover-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: clamp(30px, 5vw, 90px);
+}
+.cover h1 { font-size: clamp(48px, 5.8vw, 96px); line-height: 1.18; }
+.cover .lead { max-width: 23em; margin-top: 1.4em; }
+.cover-art {
+  display: block;
+  width: 100%;
+  height: min(65vh, 610px);
+  object-fit: cover;
+}
+.demo-steps { list-style: none; padding: 0; margin: clamp(24px, 4vh, 40px) 0 0; }
+.demo-steps li {
+  display: grid;
+  grid-template-columns: minmax(95px, .3fr) 1fr;
+  gap: 20px;
+  border-top: 1px solid #b7c6ba;
+  padding: clamp(14px, 2.5vh, 28px) 0;
+}
+.demo-steps h3, .demo-steps p { margin: 0; font-size: clamp(18px, 1.75vw, 28px); line-height: 1.55; }
+.demo-steps h3 { color: var(--teal); }
+.role-slide blockquote {
+  margin: clamp(24px, 4vh, 44px) 0 0;
+  padding: .2em 0 .2em clamp(18px, 2vw, 36px);
+  border-left: 5px solid var(--teal);
+  font-size: clamp(23px, 2.6vw, 42px);
+  font-weight: 550;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.copy-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 14px; }
+.copy {
+  padding: 8px 16px;
+  border: 1px solid var(--teal);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--teal);
+  font-size: 16px;
+  font-weight: 650;
+}
+.copy:hover { background: #e0eae0; }
+.copy-row span { font-size: 15px; color: var(--teal); }
+.try {
+  display: flex;
+  align-items: baseline;
+  gap: 1.25em;
+  margin: clamp(20px, 4vh, 44px) 0 0;
+  padding-top: .9em;
+  border-top: 1px solid #b7c6ba;
+  font-size: clamp(18px, 1.5vw, 25px);
+  color: var(--muted);
+}
+.try strong { color: var(--teal); white-space: nowrap; }
+.records {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: clamp(22px, 4vh, 44px);
+  font-size: clamp(17px, 1.65vw, 26px);
+  line-height: 1.42;
+  text-align: left;
+}
+.records th, .records td { padding: .6em .8em; border-bottom: 1px solid #bfccc0; }
+.records thead { background: var(--ink); color: white; }
+.records tbody th { color: var(--teal); }
+.closing-slide { background: var(--ink); color: var(--paper); }
+.closing-slide .kicker, .closing-slide em { color: var(--gold); }
+.closing-slide h2 { font-size: clamp(46px, 6.4vw, 102px); line-height: 1.2; }
+.closing-slide .lead { color: var(--paper); margin-top: 1.3em; }
+.nav { background: #173c39f2; }
+.progress i { background: var(--gold); }
+
+@media screen and (max-width: 760px) {
+  .slide { padding: 68px 22px 90px; }
+  .cover-layout { grid-template-columns: 1fr; gap: 22px; }
+  .cover-art { height: clamp(175px, 31vh, 320px); }
+  .cover h1 { font-size: clamp(44px, 8vw, 60px); }
+  .cover .lead { margin-top: 14px; }
+  .demo-steps li { grid-template-columns: 1fr; gap: 3px; }
+  .try { display: block; }
+  .try strong { display: block; margin-bottom: 4px; }
+  .records { font-size: 16px; }
+  .records th, .records td { padding: .65em .45em; }
+  .records tbody th { width: 25%; }
+  .closing-slide h2 { font-size: clamp(32px, 9.5vw, 58px); }
+  .wide-break { display: none; }
+}
+@media print {
+  .slide { padding: 7mm 8mm; }
+  .sheet, .cover-layout { margin: auto; }
+  .cover-art { height: 130mm; }
+  .kicker { margin-bottom: 20px; }
+  .role-slide blockquote { font-size: 28px; }
+  .closing-slide { background: var(--ink); }
+}
