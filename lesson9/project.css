@@ -94,17 +94,10 @@
   color: var(--muted);
 }
 .try strong { color: var(--teal); white-space: nowrap; }
-.records {
-  border-collapse: collapse;
-  width: 100%;
-  margin-top: clamp(22px, 4vh, 44px);
-  font-size: clamp(17px, 1.65vw, 26px);
-  line-height: 1.42;
-  text-align: left;
+#final-prompt {
+  font-size: clamp(19px, 2.2vw, 34px);
+  white-space: pre-line;
 }
-.records th, .records td { padding: .6em .8em; border-bottom: 1px solid #bfccc0; }
-.records thead { background: var(--ink); color: white; }
-.records tbody th { color: var(--teal); }
 .closing-slide { background: var(--ink); color: var(--paper); }
 .closing-slide .kicker, .closing-slide em { color: var(--gold); }
 .closing-slide h2 { font-size: clamp(46px, 6.4vw, 102px); line-height: 1.2; }
@@ -121,9 +114,6 @@
   .demo-steps li { grid-template-columns: 1fr; gap: 3px; }
   .try { display: block; }
   .try strong { display: block; margin-bottom: 4px; }
-  .records { font-size: 16px; }
-  .records th, .records td { padding: .65em .45em; }
-  .records tbody th { width: 25%; }
   .closing-slide h2 { font-size: clamp(32px, 9.5vw, 58px); }
   .wide-break { display: none; }
 }

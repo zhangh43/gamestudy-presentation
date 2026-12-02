@@ -76,21 +76,16 @@
       </div>
     </section>
 
-    <section class="slide" aria-labelledby="test-title" tabindex="-1" hidden>
+    <section class="slide role-slide" aria-labelledby="final-title" tabindex="-1" hidden>
       <div class="sheet">
-        <p class="kicker">同伴互测 <span>/</span> 同一个项目</p>
-        <h2 id="test-title">同一节课的两条评分</h2>
-        <p class="lead">用你们的系统重做 5 月 12 日的机器人社团课，核对这节课产生的记录。</p>
-        <table class="records">
-          <thead><tr><th scope="col">核对项目</th><th scope="col">小禾 · 一班</th><th scope="col">小宇 · 二班</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">当堂评分</th><td>六星</td><td>五星（默认）</td></tr>
-            <tr><th scope="row">次日待办</th><td>一班班主任表扬小禾</td><td>没有表扬待办</td></tr>
-            <tr><th scope="row">主任查看进度</th><td>一班的这项表扬已完成</td><td>二班无新增待办</td></tr>
-            <tr><th scope="row">学生选课记录</th><td>机器人社团</td><td>机器人社团</td></tr>
-          </tbody>
-        </table>
-        <p class="try"><strong>换个日期再测</strong><span>这次给小宇六星、小禾五星。哪位班主任会收到新的待办？</span></p>
+        <p class="kicker">My Project <span>/</span> 社团管理应用</p>
+        <h2 id="final-title">最终提示词示例</h2>
+        <blockquote id="final-prompt">创建一个社团管理应用，社团老师可以给每节课评分，默认五颗星，最高六颗星。上课日期可选择。评分结果保存。 初始系统管理员负责社团课程，社团老师，社团学生的创建，系统管理员支持创建demo社团老师，以及一个社团的20名学生。
+
+在上述社团管理应用中引入班主任角色，每个学生属于一个班主任，一个社团的学生可能来自不同班级。社团老师课上的评分，如果是6星，需要生成班主任待办事项，让班主任第二天班级表扬。demo也有默认的班主任用户。</blockquote>
+        <div class="copy-row no-print">
+          <button type="button" class="copy" data-prompt="final-prompt" aria-label="复制最终提示词示例">复制提示词</button><span role="status"></span>
+        </div>
       </div>
     </section>
 
